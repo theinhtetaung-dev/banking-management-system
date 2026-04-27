@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>banking_management_system.Application</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Features\Account\" />
+    <Folder Include="Features\AdminUser\" />
+    <Folder Include="Features\User\" />
+    <Folder Include="Features\Transcation\" />
+    <Folder Include="Features\Township\" />
+    <Folder Include="Features\State\" />
+  </ItemGroup>
+
+</Project>
