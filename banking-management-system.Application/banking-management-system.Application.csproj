@@ -8,12 +8,17 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Features\Account\" />
     <Folder Include="Features\AdminUser\" />
     <Folder Include="Features\User\" />
     <Folder Include="Features\Transcation\" />
     <Folder Include="Features\Township\" />
     <Folder Include="Features\State\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\banking-management-system.DataAccess\banking-management-system.DataAccess.csproj" />
+    <ProjectReference Include="..\banking-management-system.Domain\banking-management-system.Domain.csproj" />
+    <ProjectReference Include="..\banking-management-system.shared\banking-management-system.shared.csproj" />
   </ItemGroup>
 
 </Project>

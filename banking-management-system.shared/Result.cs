@@ -1,4 +1,4 @@
-﻿public class Result<T> : IResult<T>
+﻿public class Result<T> 
 {
     public bool IsSuccess { get; set; }
     public bool IsError { get { return !IsSuccess; } }

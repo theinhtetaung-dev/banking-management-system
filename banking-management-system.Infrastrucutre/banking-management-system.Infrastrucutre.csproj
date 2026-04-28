@@ -8,10 +8,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Repositories\" />
-  </ItemGroup>
-
-  <ItemGroup>
     <ProjectReference Include="..\banking-management-system.Application\banking-management-system.Application.csproj" />
     <ProjectReference Include="..\banking-management-system.DataAccess\banking-management-system.DataAccess.csproj" />
     <ProjectReference Include="..\banking-management-system.Domain\banking-management-system.Domain.csproj" />

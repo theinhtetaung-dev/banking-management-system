@@ -33,6 +33,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "banking-management-system.D
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "banking-management-system.DataAccess", "banking-management-system.DataAccess\banking-management-system.DataAccess.csproj", "{A085BDB9-37AC-4300-BED6-DB186AE98225}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "banking-management-system.shared", "banking-management-system.shared\banking-management-system.shared.csproj", "{DFD592E5-BA9C-4A84-A71F-799F87C9BAD7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -83,6 +85,10 @@ Global
 		{A085BDB9-37AC-4300-BED6-DB186AE98225}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A085BDB9-37AC-4300-BED6-DB186AE98225}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A085BDB9-37AC-4300-BED6-DB186AE98225}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DFD592E5-BA9C-4A84-A71F-799F87C9BAD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DFD592E5-BA9C-4A84-A71F-799F87C9BAD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DFD592E5-BA9C-4A84-A71F-799F87C9BAD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DFD592E5-BA9C-4A84-A71F-799F87C9BAD7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
